@@ -6,8 +6,6 @@ This project analyzes the relationship between the Reserve Bank of India's (RBI)
 
 The objective is to understand how monetary policy influences inflation and to visualize the interaction between interest rate decisions and Consumer Price Index (CPI) inflation over time.
 
-This project is designed as a finance and economics portfolio project for analyst, research, and CFA-related opportunities.
-
 ---
 
 ## Objectives
